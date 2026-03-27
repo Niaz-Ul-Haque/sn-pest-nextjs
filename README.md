@@ -1,0 +1,87 @@
+# SN Pest Control - Next.js
+
+A bilingual (English/French) pest control website built with Next.js 15 and React 19.
+
+## Tech Stack
+
+- **Framework:** Next.js 15.1.0
+- **React:** 19.0.0
+- **TypeScript:** 5.7.0
+- **Styling:** CSS (global styles)
+- **Deployment:** Vercel (static export)
+
+## Getting Started
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run development server
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) to view the site.
+
+### Build for production
+
+```bash
+npm run build
+```
+
+The static site will be exported to the `out/` folder.
+
+## Project Structure
+
+```
+├── app/                    # Next.js App Router
+│   ├── globals.css        # Global styles
+│   ├── layout.tsx         # Root layout
+│   ├── page.tsx           # Homepage
+│   ├── pests/             # Pest pages
+│   │   ├── page.tsx       # Pest library index
+│   │   └── [slug]/        # Dynamic pest pages
+│   ├── privacy-policy/    # Privacy policy page
+│   └── terms-of-service/  # Terms of service page
+├── components/            # Reusable components
+│   ├── Header.tsx
+│   ├── Footer.tsx
+│   ├── Breadcrumbs.tsx
+│   ├── BackToTop.tsx
+│   ├── SkipLink.tsx
+│   └── LanguageSwitcher.tsx
+├── contexts/              # React contexts
+│   └── LanguageContext.tsx
+├── data/                  # Data files
+│   └── pests.ts          # Pest information
+└── public/               # Static assets
+    ├── images/
+    ├── admin/            # Decap CMS
+    ├── robots.txt
+    ├── sitemap.xml
+    └── site.webmanifest
+```
+
+## Features
+
+- 🌐 Bilingual support (English/French)
+- 📱 Responsive design
+- ♿ Accessibility features (skip links, ARIA)
+- 🔍 SEO optimized with JSON-LD schemas
+- 📄 Static site generation for fast loading
+- 🎨 Original design preserved from HTML/CSS migration
+
+## Pages
+
+- **Homepage** - Main landing page with services overview
+- **Pest Library** - Index of all pest types
+- **Individual Pest Pages** - Detailed info for 8 pests (bed bugs, rats, mice, cockroaches, ants, wasps, spiders, fleas)
+- **Privacy Policy** - Legal privacy information
+- **Terms of Service** - Legal terms
+
+## Deployment
+
+This project is configured for Vercel deployment with static export. Simply connect your repository to Vercel for automatic deployments.
